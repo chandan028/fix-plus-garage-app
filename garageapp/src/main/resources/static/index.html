@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIX PLUS - Garage Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FIX PLUS - Garage Management System</h1>
+    </header>
+    <main>
+        <div class="container">
+            <h2>Manage Customers</h2>
+            <form id="customer-form">
+                <input type="text" id="customer-name" placeholder="Customer Name" required>
+                <input type="tel" id="customer-phone" placeholder="Phone Number" required>
+                <input type="email" id="customer-email" placeholder="Email Address">
+                <button type="submit">Add Customer</button>
+            </form>
+            <h3>Existing Customers</h3>
+            <table id="customers-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Customer data will be loaded here -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="container">
+            <h2>Indian Road Cars Database</h2>
+            <table id="cars-table">
+                <thead>
+                    <tr>
+                        <th>Brand</th>
+                        <th>Model</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Car data will be loaded here -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
